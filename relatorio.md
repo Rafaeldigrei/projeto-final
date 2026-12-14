@@ -3,12 +3,12 @@
 ## 1. Integrantes
 
 - Rafael Leite Firmino – RA: 1493073
-- Guilherme de Oliveira Ferreira – RA: XXXXXXXX
+- Guilherme de Oliveira Ferreira – RA: 1495460
 
 ## 2. Dataset utilizado
 
 - **Nome:** Wine Dataset
-- **Link:** https://archive.ics.uci.edu/dataset/109/wine (também disponível em `sklearn.datasets.load_wine`)
+- **Link:** https://archive.ics.uci.edu/dataset/109/wine 
 - **Contexto do problema:** o dataset reúne análises químicas de vinhos produzidos na mesma região da Itália, mas feitos com três tipos (cultivares) diferentes de uva. O problema é descobrir, a partir da composição química, de qual cultivar o vinho veio.
 - **Quantidade de registros:** 178
 - **Quantidade de atributos:** 13 (todos numéricos)
@@ -59,7 +59,6 @@
 | 1 (class_1) | 71 |
 | 2 (class_2) | 48 |
 
-![Distribuição do target](../imagens/distribuicao_target.png)
 
 ### Principais observações
 
@@ -77,7 +76,7 @@
 
 ## 5. Execução inicial do modelo
 
-- **Notebook no Google Colab:** COLE_O_LINK_AQUI
+- **Notebook no Google Colab:** https://colab.research.google.com/drive/1JqaGiiaFzAGqfyMztx6yoCyyFwZra5Bq?usp=sharing
 
 ### Etapas executadas
 
@@ -159,8 +158,6 @@ Linhas = classe real; colunas = classe prevista.
 | class_1 | 0 | 18 | 3 |
 | class_2 | 0 | 0 | 15 |
 
-![Matriz de confusão inicial](../imagens/matriz_inicial.png)
-![Matriz de confusão com padronização](../imagens/matriz_padronizado.png)
 
 ### Atributos mais relevantes
 
@@ -211,10 +208,10 @@ O projeto mostrou que a **preparação dos dados pode importar mais do que os pa
 
 ## 10. Contribuições individuais
 
-- **Rafael Leite Firmino:** PREENCHER
-- **Guilherme de Oliveira Ferreira:** PREENCHER
+- **Rafael Leite Firmino:** Organização do Github e Relatório 
+- **Guilherme de Oliveira Ferreira:** Google Collab e Apresentação 
 
 ## 11. Links
 
-- Notebook (Colab): COLE_O_LINK_AQUI
-- Vídeo: COLE_O_LINK_AQUI
+- Notebook: https://colab.research.google.com/drive/1JqaGiiaFzAGqfyMztx6yoCyyFwZra5Bq?usp=sharing
+- Vídeo: https://youtu.be/CwLQlknqz3M
