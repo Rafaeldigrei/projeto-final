@@ -14,7 +14,7 @@ Classificação de vinhos (Wine Dataset) com KNN, incluindo análise estatístic
 - Notebook: [abrir](https://colab.research.google.com/drive/1JqaGiiaFzAGqfyMztx6yoCyyFwZra5Bq?usp=sharing)
 - Relatório: [acessar](relatorio.md)
 - Apresentação: [slides](slide.pdf)
-- Vídeo: [assistir](COLE_O_LINK_AQUI) 
+- Vídeo: [assistir](https://youtu.be/CwLQlknqz3M) 
 
 ## Dataset
 
@@ -55,7 +55,5 @@ Classificação de vinhos (Wine Dataset) com KNN, incluindo análise estatístic
 
 ## Estrutura do repositório
 
-- `notebook/` – notebook do projeto (`.ipynb`)
-- `relatorio/` – relatório completo em Markdown
-- `apresentacao/` – slides finais
-- `imagens/` – gráficos usados no relatório
+- `relatorio.md` – relatório completo em Markdown
+- `slide.pdf` – slides finais
