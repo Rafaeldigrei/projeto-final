@@ -48,11 +48,6 @@ Classificação de vinhos (Wine Dataset) com KNN, incluindo análise estatístic
 - Reduzir o teste para 20% mudou as métricas, mas o conjunto de teste ficou pequeno (36 vinhos) e diferente, então a comparação não é direta.
 - Os atributos mais relacionados à classe foram *flavanoids*, *od280/od315* e *total_phenols*.
 
-## Contribuições individuais
-
-- **Rafael Leite Firmino:** PREENCHER
-- **Guilherme de Oliveira Ferreira:** PREENCHER
-
 ## Como executar
 
 1. Abra o notebook no Google Colab pelo link acima.
