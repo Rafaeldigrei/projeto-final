@@ -7,7 +7,7 @@ Classificação de vinhos (Wine Dataset) com KNN, incluindo análise estatístic
 | Nome | RA | GitHub |
 |------|----|--------|
 | Rafael Leite Firmino | 1493073 | Rafaeldigrei |
-| Guilherme de Oliveira Ferreira | 1495460 | Guilherme-de-oliveira-ferreira |
+| Guilherme de Oliveira Ferreira | 1495460 | Guilherme-oliveira-ferreira |
 
 ## Links
 
