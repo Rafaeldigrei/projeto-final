@@ -12,7 +12,7 @@ Classificação de vinhos (Wine Dataset) com KNN, incluindo análise estatístic
 ## Links
 
 - Notebook: [abrir](https://colab.research.google.com/drive/1JqaGiiaFzAGqfyMztx6yoCyyFwZra5Bq?usp=sharing)
-- Relatório: [relatorio/relatorio.md](relatorio/relatorio.md)
+- Relatório: [acessar](relatorio.md)
 - Apresentação: [slides](slide.pdf)
 - Vídeo: [assistir](COLE_O_LINK_AQUI) 
 
